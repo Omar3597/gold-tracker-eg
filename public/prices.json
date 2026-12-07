@@ -1,34 +1,34 @@
 {
   "source": "iSagha (market.isagha.com)",
   "sourceUrl": "https://market.isagha.com/prices/eg",
-  "fetchedAt": "2026-12-07T04:00:16.404Z",
+  "fetchedAt": "2026-12-07T15:57:59.830Z",
   "currency": "EGP",
   "unit": "gram",
   "karats": {
     "k14": {
       "karat": 14,
-      "sellPerGram": 3953.25,
-      "buyPerGram": 3913.25
+      "sellPerGram": 3946.75,
+      "buyPerGram": 3906.75
     },
     "k18": {
       "karat": 18,
-      "sellPerGram": 5082.75,
-      "buyPerGram": 5031.5
+      "sellPerGram": 5074.25,
+      "buyPerGram": 5022.75
     },
     "k21": {
       "karat": 21,
-      "sellPerGram": 5930,
-      "buyPerGram": 5870
+      "sellPerGram": 5920,
+      "buyPerGram": 5860
     },
     "k22": {
       "karat": 22,
-      "sellPerGram": 6212.5,
-      "buyPerGram": 6149.5
+      "sellPerGram": 6202,
+      "buyPerGram": 6139
     },
     "k24": {
       "karat": 24,
-      "sellPerGram": 6777.25,
-      "buyPerGram": 6708.5
+      "sellPerGram": 6765.75,
+      "buyPerGram": 6697.25
     }
   }
 }
